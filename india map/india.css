@@ -1,0 +1,48 @@
+body{
+    font-family:Arial;
+    text-align:center;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.map{
+    position:relative;
+}
+
+.map img{
+    width:500px;
+}
+
+.state{
+    position:absolute;
+    background:red;
+    color:white;
+    border:none;
+    padding:5px;
+    cursor:pointer;
+}
+
+.tn{
+    bottom:40px;
+    left:180px;
+}
+
+.kl{
+    bottom:80px;
+    left:140px;
+}
+
+.ka{
+    bottom:150px;
+    left:160px;
+}
+
+#info{
+    width:300px;
+    border:1px solid gray;
+    padding:20px;
+}
